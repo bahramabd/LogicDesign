@@ -1,0 +1,8 @@
+INTSTYLE=ise
+INFILE=C:\Users\Bahram\Downloads\lab3_part2\Board232.ncd
+OUTFILE=C:\Users\Bahram\Downloads\lab3_part2\Board232.bit
+FAMILY=Spartan3E
+PART=xc3s250e-5cp132
+WORKINGDIR=C:\Users\Bahram\Downloads\lab3_part2
+LICENSE=WebPack
+USER_INFO=0_0_239

@@ -1,0 +1,171 @@
+--------------------------------------------------------------------------------
+Release 12.4 Trace  (nt)
+Copyright (c) 1995-2010 Xilinx, Inc.  All rights reserved.
+
+C:\Xilinx\12.4\ISE_DS\ISE\bin\nt\unwrapped\trce.exe -intstyle ise -v 3 -s 5 -n
+3 -fastpaths -xml Board232.twx Board232.ncd -o Board232.twr Board232.pcf -ucf
+Board232.ucf
+
+Design file:              Board232.ncd
+Physical constraint file: Board232.pcf
+Device,package,speed:     xc3s250e,cp132,-5 (PRODUCTION 1.27 2010-11-18)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+INFO:Timing:3390 - This architecture does not support a default System Jitter 
+   value, please add SYSTEM_JITTER constraint to the UCF to modify the Clock 
+   Uncertainty calculation.
+INFO:Timing:3389 - This architecture does not support 'Discrete Jitter' and 
+   'Phase Error' calculations, these terms will be zero in the Clock 
+   Uncertainty calculation.  Please make appropriate modification to 
+   SYSTEM_JITTER to account for the unsupported Discrete Jitter and Phase 
+   Error.
+
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Setup/Hold to clock btn<0>
+------------+------------+------------+------------------+--------+
+            |Max Setup to|Max Hold to |                  | Clock  |
+Source      | clk (edge) | clk (edge) |Internal Clock(s) | Phase  |
+------------+------------+------------+------------------+--------+
+sw<0>       |    2.767(R)|    2.851(R)|clk               |   0.000|
+sw<1>       |    2.408(R)|    2.966(R)|clk               |   0.000|
+sw<2>       |    1.799(R)|    3.182(R)|clk               |   0.000|
+sw<3>       |    4.393(R)|    2.137(R)|clk               |   0.000|
+sw<4>       |    3.054(R)|    2.600(R)|clk               |   0.000|
+sw<5>       |    4.331(R)|    2.255(R)|clk               |   0.000|
+sw<6>       |    2.873(R)|    2.116(R)|clk               |   0.000|
+sw<7>       |    2.591(R)|    2.873(R)|clk               |   0.000|
+------------+------------+------------+------------------+--------+
+
+Setup/Hold to clock btn<3>
+------------+------------+------------+------------------+--------+
+            |Max Setup to|Max Hold to |                  | Clock  |
+Source      | clk (edge) | clk (edge) |Internal Clock(s) | Phase  |
+------------+------------+------------+------------------+--------+
+sw<0>       |    2.975(R)|    2.591(R)|clk               |   0.000|
+sw<1>       |    2.616(R)|    2.706(R)|clk               |   0.000|
+sw<2>       |    2.007(R)|    2.922(R)|clk               |   0.000|
+sw<3>       |    4.601(R)|    1.877(R)|clk               |   0.000|
+sw<4>       |    3.262(R)|    2.340(R)|clk               |   0.000|
+sw<5>       |    4.539(R)|    1.995(R)|clk               |   0.000|
+sw<6>       |    3.081(R)|    1.856(R)|clk               |   0.000|
+sw<7>       |    2.799(R)|    2.613(R)|clk               |   0.000|
+------------+------------+------------+------------------+--------+
+
+Clock btn<0> to Pad
+------------+------------+------------------+--------+
+            | clk (edge) |                  | Clock  |
+Destination |   to PAD   |Internal Clock(s) | Phase  |
+------------+------------+------------------+--------+
+led<0>      |    9.833(R)|clk               |   0.000|
+led<1>      |   10.498(R)|clk               |   0.000|
+led<2>      |    9.811(R)|clk               |   0.000|
+led<3>      |   10.034(R)|clk               |   0.000|
+led<4>      |   10.005(R)|clk               |   0.000|
+led<5>      |    9.793(R)|clk               |   0.000|
+led<6>      |   10.237(R)|clk               |   0.000|
+led<7>      |   10.644(R)|clk               |   0.000|
+seg<0>      |   16.282(R)|clk               |   0.000|
+seg<1>      |   17.031(R)|clk               |   0.000|
+seg<2>      |   17.353(R)|clk               |   0.000|
+seg<3>      |   16.784(R)|clk               |   0.000|
+seg<4>      |   17.355(R)|clk               |   0.000|
+seg<5>      |   16.377(R)|clk               |   0.000|
+seg<6>      |   17.029(R)|clk               |   0.000|
+------------+------------+------------------+--------+
+
+Clock btn<3> to Pad
+------------+------------+------------------+--------+
+            | clk (edge) |                  | Clock  |
+Destination |   to PAD   |Internal Clock(s) | Phase  |
+------------+------------+------------------+--------+
+led<0>      |    9.573(R)|clk               |   0.000|
+led<1>      |   10.238(R)|clk               |   0.000|
+led<2>      |    9.551(R)|clk               |   0.000|
+led<3>      |    9.774(R)|clk               |   0.000|
+led<4>      |    9.745(R)|clk               |   0.000|
+led<5>      |    9.533(R)|clk               |   0.000|
+led<6>      |    9.977(R)|clk               |   0.000|
+led<7>      |   10.384(R)|clk               |   0.000|
+seg<0>      |   16.022(R)|clk               |   0.000|
+seg<1>      |   16.771(R)|clk               |   0.000|
+seg<2>      |   17.093(R)|clk               |   0.000|
+seg<3>      |   16.524(R)|clk               |   0.000|
+seg<4>      |   17.095(R)|clk               |   0.000|
+seg<5>      |   16.117(R)|clk               |   0.000|
+seg<6>      |   16.769(R)|clk               |   0.000|
+------------+------------+------------------+--------+
+
+Clock mclk to Pad
+------------+------------+------------------+--------+
+            | clk (edge) |                  | Clock  |
+Destination |   to PAD   |Internal Clock(s) | Phase  |
+------------+------------+------------------+--------+
+an<0>       |    9.014(R)|mclk_BUFGP        |   0.000|
+an<1>       |    9.164(R)|mclk_BUFGP        |   0.000|
+an<2>       |    9.868(R)|mclk_BUFGP        |   0.000|
+an<3>       |    9.268(R)|mclk_BUFGP        |   0.000|
+seg<0>      |   12.862(R)|mclk_BUFGP        |   0.000|
+seg<1>      |   13.611(R)|mclk_BUFGP        |   0.000|
+seg<2>      |   13.869(R)|mclk_BUFGP        |   0.000|
+seg<3>      |   13.364(R)|mclk_BUFGP        |   0.000|
+seg<4>      |   13.871(R)|mclk_BUFGP        |   0.000|
+seg<5>      |   12.957(R)|mclk_BUFGP        |   0.000|
+seg<6>      |   13.609(R)|mclk_BUFGP        |   0.000|
+------------+------------+------------------+--------+
+
+Clock to Setup on destination clock btn<0>
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+btn<0>         |    4.602|         |         |         |
+btn<3>         |    4.602|         |         |         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock btn<3>
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+btn<0>         |    4.602|         |         |         |
+btn<3>         |    4.602|         |         |         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock mclk
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+mclk           |    3.849|         |         |         |
+---------------+---------+---------+---------+---------+
+
+
+Analysis completed Wed Jun 15 22:33:13 2022 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 128 MB
+
+
+

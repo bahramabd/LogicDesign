@@ -1,0 +1,670 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IMPORTANT: This is an internal file that has been generated
+     by the Xilinx ISE software.  Any direct editing or
+     changes made to this file may result in unpredictable
+     behavior or data corruption.  It is strongly advised that
+     users do not edit the contents of this file. -->
+<messages>
+<msg type="warning" file="HDLCompilers" num="261" delta="old" ><arg fmt="%s" index="1">&quot;Board232.v&quot; line 67 </arg>Connection to output port &apos;<arg fmt="%s" index="2">bcd</arg>&apos; does not match port size
+</msg>
+
+<msg type="warning" file="Xst" num="905" delta="old" >&quot;<arg fmt="%s" index="1">Board232.v</arg>&quot; line <arg fmt="%d" index="2">82</arg>: One or more signals are missing in the sensitivity list of always block. To enable synthesis of FPGA/CPLD hardware, XST will assume that all necessary signals are present in the sensitivity list. Please note that the result of the synthesis may differ from the initial design specification. The missing signals are:
+<arg fmt="%s" index="3">&lt;sw&gt;, &lt;bcd_result&gt;, &lt;tmp_digit&gt;</arg>
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">j</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">100000</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;0&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;0&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;0&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;1&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;1&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;1&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;2&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;2&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;2&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;3&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;3&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;3&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;4&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;4&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;4&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;5&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;5&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;5&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;6&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;6&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;6&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;7&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;7&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;7&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;8&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;8&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;8&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;9&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;9&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;9&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;10&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;10&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;10&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;11&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;11&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;11&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;12&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;12&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;12&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;13&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;13&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;13&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;14&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;14&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;14&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;15&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;15&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;15&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;16&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;16&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;16&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;17&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;17&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;17&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;18&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;18&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;18&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;19&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;19&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;19&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;20&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;20&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;20&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;21&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;21&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;21&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;22&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;22&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;22&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;23&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;23&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;23&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;24&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;24&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;24&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;25&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;25&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;25&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;26&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;26&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;26&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;27&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;27&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;27&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;28&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;28&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;28&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;29&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;29&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;29&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;30&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;30&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;30&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;31&gt;&lt;9&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;31&gt;&lt;8&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">r&lt;31&gt;&lt;7&gt;</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">0</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="info" file="Xst" num="2679" delta="old" >Register &lt;<arg fmt="%s" index="1">$FAKE_5</arg>&gt; in unit &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt; has a constant value of <arg fmt="%s" index="3">1</arg> during circuit operation. The register is replaced by logic.
+</msg>
+
+<msg type="warning" file="Xst" num="1305" delta="old" >Output &lt;<arg fmt="%s" index="1">bcd&lt;20:13&gt;</arg>&gt; is never assigned. Tied to value <arg fmt="%s" index="2">00000000</arg>.
+</msg>
+
+<msg type="warning" file="Xst" num="647" delta="old" >Input &lt;<arg fmt="%s" index="1">btn&lt;1&gt;</arg>&gt; is never used. This port will be preserved and left unconnected if it belongs to a top-level block or it belongs to a sub-block and the hierarchy of this sub-block is preserved.
+</msg>
+
+<msg type="warning" file="Xst" num="646" delta="old" >Signal &lt;<arg fmt="%s" index="1">tmp_digit</arg>&gt; is assigned but never used. This unconnected signal will be trimmed during the optimization process.
+</msg>
+
+<msg type="info" file="Xst" num="1767" delta="old" >HDL ADVISOR - Resource sharing has identified that some arithmetic operations in this design can share the same physical resources for reduced device utilization. For improved clock frequency you may try to disable resource sharing.
+</msg>
+
+<msg type="info" file="Xst" num="2385" delta="old" >HDL ADVISOR - You can improve the performance of the multiplier <arg fmt="%s" index="1">Mmult_result_mult0004</arg> by adding <arg fmt="%d" index="2">1</arg> register level(s).
+</msg>
+
+<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">z_5</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">lab4_2</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="2677" delta="old" >Node &lt;<arg fmt="%s" index="1">mclk_counter_26</arg>&gt; of sequential type is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1293" delta="old" >FF/Latch &lt;<arg fmt="%s" index="1">z_4</arg>&gt; has a constant value of <arg fmt="%d" index="2">0</arg> in block &lt;<arg fmt="%s" index="3">lab4_2</arg>&gt;. This FF/Latch will be trimmed during the optimization process.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;16&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;17&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;18&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;19&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;20&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;21&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;22&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;23&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;24&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;25&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;26&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;27&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;28&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;29&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;30&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;31&gt;_1</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;16&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;17&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;18&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;19&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;20&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;21&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;22&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;23&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;24&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;25&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;26&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;27&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;28&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;29&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;30&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;31&gt;_2</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;16&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;17&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;18&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;19&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;20&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;21&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;22&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;23&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;24&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;25&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;26&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;27&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;28&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;29&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;30&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;31&gt;_3</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;16&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;17&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;18&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;19&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;20&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;21&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;22&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;23&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;24&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;25&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;26&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;27&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;28&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;29&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;30&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;31&gt;_4</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;16&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;17&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;18&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;19&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;20&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;21&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;22&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;23&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;24&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;25&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;26&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;27&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;28&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;29&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;30&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;31&gt;_5</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;16&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;17&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;18&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;19&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;20&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;21&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;22&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;23&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;24&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;25&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;26&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;27&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;28&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;29&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;30&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;31&gt;_6</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;16&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;17&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;18&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;19&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;20&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;21&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;22&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;23&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;24&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;25&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;26&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;27&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;28&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;29&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;30&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+<msg type="warning" file="Xst" num="1898" delta="old" >Due to constant pushing, FF/Latch &lt;<arg fmt="%s" index="1">HH/r&lt;31&gt;_0</arg>&gt; is unconnected in block &lt;<arg fmt="%s" index="2">Board232</arg>&gt;.
+</msg>
+
+</messages>
+

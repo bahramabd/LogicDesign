@@ -1,0 +1,3 @@
+vhdtdtfi -lib work C:/Users/Bahram/Downloads/lab3_part2/lab3_2.v -lang verilog -prj lab3_2 -o lab3_2.spl -module lab3_2 -template C:/Xilinx/12.4/ISE_DS/ISE//data/splveri.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan3e lab3_2.spl C:/Users/Bahram/Downloads/lab3_part2/lab3_2.sym 
+vhdtdtfi -lang verilog -prj lab3_2 -o C:/Users/Bahram/Downloads/lab3_part2/lab3_2.tfi -lib work C:/Users/Bahram/Downloads/lab3_part2//lab3_2.v -module lab3_2 -template C:/Xilinx/12.4/ISE_DS/ISE//data/tfi.tft -deleteonerror 

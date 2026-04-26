@@ -1,0 +1,29 @@
+Command line:
+   testbench_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  51699
+
+Fri May 20 21:41:29 2022
+
+
+ Elaboration Time: 0.015625 sec
+
+ Current Memory Usage: 807.932 Meg
+
+ Total Signals          : 25
+ Total Nets             : 40
+ Total Signal Drivers   : 19
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 25
+ Total Traceable Variables  : 36
+ Total Scalar Nets and Variables : 277
+Total Line Count : 1949
+
+ Total Simulation Time: 0.078125 sec
+
+ Current Memory Usage: 807.932 Meg
+
+Fri May 20 21:41:42 2022
+

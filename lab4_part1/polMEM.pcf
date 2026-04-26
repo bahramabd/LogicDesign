@@ -1,0 +1,8 @@
+//! **************************************************************************
+// Written by: Map M.81d on Wed Jun 15 23:24:50 2022
+//! **************************************************************************
+
+SCHEMATIC START;
+NET "CLK_BUFGP/IBUFG" BEL "CLK_BUFGP/BUFG.GCLKMUX" USELOCALCONNECT;
+SCHEMATIC END;
+

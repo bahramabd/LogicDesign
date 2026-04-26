@@ -1,0 +1,22 @@
+
+
+
+// Instantiate the module
+lab3_2 instance_name (
+    .smartCode(smartCode), 
+    .CLK(CLK), 
+    .lab(lab), 
+    .mode(mode), 
+    .numOfStuInMera(numOfStuInMera), 
+    .numOfStuInDigital(numOfStuInDigital), 
+    .restrictionWarnMera(restrictionWarnMera), 
+    .isFullMera(isFullMera), 
+    .isEmptyMera(isEmptyMera), 
+    .unlockMera(unlockMera), 
+    .restrictionWarnDigital(restrictionWarnDigital), 
+    .isFullDigital(isFullDigital), 
+    .isEmptyDigital(isEmptyDigital), 
+    .unlockDigital(unlockDigital)
+    );
+
+

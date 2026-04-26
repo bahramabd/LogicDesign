@@ -1,0 +1,198 @@
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+bitgen -intstyle ise -f ic1337.ut ic1337.ncd 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+bitgen -intstyle ise -f ic1337.ut ic1337.ncd 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+bitgen -intstyle ise -f ic1337.ut ic1337.ncd 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+bitgen -intstyle ise -f ic1337.ut ic1337.ncd 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+bitgen -intstyle ise -f ic1337.ut ic1337.ncd 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+xst -intstyle ise -ifn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.xst" -ofn "C:/Users/Bahram/Downloads/lab3_part1/lab3_part1/ic1337.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc3s250e-cp132-5 ic1337.ngc ic1337.ngd  
+map -intstyle ise -p xc3s250e-cp132-5 -cm area -ir off -pr off -c 100 -o ic1337_map.ncd ic1337.ngd ic1337.pcf 
+par -w -intstyle ise -ol high -t 1 ic1337_map.ncd ic1337.ncd ic1337.pcf 
+trce -intstyle ise -v 3 -s 5 -n 3 -fastpaths -xml ic1337.twx ic1337.ncd -o ic1337.twr ic1337.pcf 

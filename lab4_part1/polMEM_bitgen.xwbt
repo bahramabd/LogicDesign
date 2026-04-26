@@ -1,0 +1,8 @@
+INTSTYLE=ise
+INFILE=C:\Users\Bahram\Downloads\lab4_part1\polMEM.ncd
+OUTFILE=C:\Users\Bahram\Downloads\lab4_part1\polMEM.bit
+FAMILY=Spartan3E
+PART=xc3s100e-5cp132
+WORKINGDIR=C:\Users\Bahram\Downloads\lab4_part1
+LICENSE=WebPack
+USER_INFO=0_0_239

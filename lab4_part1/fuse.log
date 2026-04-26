@@ -1,0 +1,20 @@
+Running: C:\Xilinx\12.4\ISE_DS\ISE\bin\nt\unwrapped\fuse.exe -intstyle ise -incremental -lib unisims_ver -lib unimacro_ver -lib xilinxcorelib_ver -o C:/Users/Bahram/Downloads/lab4_part1/testbench_ROM_isim_beh.exe -prj C:/Users/Bahram/Downloads/lab4_part1/testbench_ROM_beh.prj work.testbench_ROM work.glbl 
+ISim M.81d (signature 0xcb73ee62)
+Number of CPUs detected in this system: 12
+Turning on mult-threading, number of parallel sub-compilation jobs: 24 
+Determining compilation order of HDL files
+Analyzing Verilog file \"C:/Users/Bahram/Downloads/lab4_part1/lab4_1.v\" into library work
+Analyzing Verilog file \"C:/Users/Bahram/Downloads/lab4_part1/testbench_ROM.v\" into library work
+Analyzing Verilog file \"C:/Xilinx/12.4/ISE_DS/ISE//verilog/src/glbl.v\" into library work
+Starting static elaboration
+Completed static elaboration
+Fuse Memory Usage: 149060 KB
+Fuse CPU Usage: 93 ms
+Compiling module lab4ROM
+Compiling module testbench_ROM
+Compiling module glbl
+Time Resolution for simulation is 1ps.
+Compiled 3 Verilog Units
+Built simulation executable C:/Users/Bahram/Downloads/lab4_part1/testbench_ROM_isim_beh.exe
+Fuse Memory Usage: 156796 KB
+Fuse CPU Usage: 140 ms

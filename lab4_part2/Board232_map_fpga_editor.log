@@ -1,0 +1,21 @@
+#:C0     
+#Xilinx FPGA Editor Command Log File
+#Editor Version:
+#:V   NT M2.1 M.81d
+#Current Working Directory:
+#:D   C:\Users\Bahram\Downloads\lab4_part2
+#Date/Time:
+#:T   Fri Jun 17 00:02:21 2022
+#------------------------------
+	#Reading Board232_map.ncd...
+	#Loading device for application Rf_Device from file '3s250e.nph' in environment C:\Xilinx\12.4\ISE_DS\ISE\.
+	#   "Board232" is an NCD, version 3.2, device xc3s250e, package cp132, speed -5
+	#Design creation date: 2022.06.05.16.10.32
+	#Building chip graphics...
+	#Loading speed info...
+	#1
+setattr main edit-mode no-logic-changes
+	#2
+unselect -all
+	#3
+unselect -all

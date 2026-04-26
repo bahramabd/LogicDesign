@@ -1,0 +1,20 @@
+[Inputs]
+CLK
+lab
+=smartCode[4:0]=
+=mode[1:0]=
+[Outputs]
+restrictionWarnMera
+isFullMera
+isEmptyMera
+unlockMera
+restrictionWarnDigital
+isFullDigital
+isEmptyDigital
+unlockDigital
+=numOfStuInMera[5:0]=
+=numOfStuInDigital[5:0]=
+[BiDir]
+[ATTRIBUTES]
+VeriModel lab3_2
+
